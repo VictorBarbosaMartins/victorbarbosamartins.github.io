@@ -120,9 +120,19 @@ O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor B
   <img src="/images/lst.jpg" alt="Large-Sized Telescope (LST) em La Palma" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://lst.iac.es/">Colaboração LST (CTAO)</a></h4>
-    <p style="margin-bottom: 0.5em;">O Large-Sized Telescope (LST) é um dos principais componentes do Cherenkov Telescope Array Observatory (CTAO), localizado em La Palma, Espanha. Ele é projetado para detectar os raios gama de mais baixa energia observáveis pelo CTAO.</p>
-    <h4 style="margin-top: 1em; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">Consórcio CTAO</a></h4>
+    <p style="margin-bottom: 0;">O Large-Sized Telescope (LST) é um dos principais componentes do Cherenkov Telescope Array Observatory (CTAO), localizado em La Palma, Espanha. Ele é projetado para detectar os raios gama de mais baixa energia observáveis pelo CTAO.</p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
+  <div style="width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <a href="/images/ctao-south.jpg" style="display: block;"><img src="/images/ctao-south.jpg" alt="Concepção artística do conjunto de telescópios do CTAO Sul sob a Via Láctea no deserto do Atacama, Chile" width="1920" height="1080" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"></a>
+    <small style="display: block; font-size: 0.8em; margin-top: 0.25em;">Ilustração · <a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> (<a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>)</small>
+  </div>
+  <div style="flex: 1; min-width: 250px;">
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">Consórcio CTAO</a></h4>
     <p style="margin-bottom: 0;">Por meio do meu vínculo com a Ruhr University Bochum, sou membro pleno da Colaboração LST e do Consórcio CTAO.</p>
+    <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">Configuração do CTAO Sul</a></p>
   </div>
 </div>
 

@@ -8,6 +8,8 @@ author_profile: true
 
 I am an Assistant Professor at the [Institute of Physics](https://if.ufg.br/) of the **Federal University of Goiás (UFG)**, Brazil, and hold a **[CNPq](https://www.gov.br/cnpq/pt-br) Research Productivity Fellowship**. I am also a member of the [Graduate Program in Physics (PPG)](https://posgraduacao.if.ufg.br/).
 
+I lead **[AstroGYN](/group/)**, the Astroparticle Physics Group at the Federal University of Goiás (UFG), which I founded in 2025.
+
 My research focuses on **Astroparticle Physics** and **Multi-messenger Astronomy**, with particular emphasis on **very-high-energy gamma rays** and **ultra-high-energy cosmic rays**. My research spans a variety of astrophysical environments, with a primary interest in extragalactic sources, particularly **radio galaxies and other types of Active Galactic Nuclei (AGN)**.
 
 I am a full member of the [H.E.S.S. Collaboration](https://hess-experiment.eu/) and an external collaborator with the [Multi-Messenger Group](https://www.astro.ruhr-uni-bochum.de/?page_id=9226&lang=en) at [Ruhr University Bochum](https://www.ruhr-uni-bochum.de/en). Through this affiliation, I am also a full member of the [Large-Sized Telescope (LST) Collaboration](https://lst.iac.es/) and the [CTAO Consortium](https://www.ctao.org/partners/ctao-consortium/).

@@ -120,9 +120,19 @@ The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor 
   <img src="/images/lst.jpg" alt="Large-Sized Telescope (LST) at La Palma" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://lst.iac.es/">LST Collaboration (CTAO)</a></h4>
-    <p style="margin-bottom: 0.5em;">The Large-Sized Telescope (LST) is a key component of the Cherenkov Telescope Array Observatory (CTAO), located in La Palma, Spain, designed to detect the lowest energy gamma rays.</p>
-    <h4 style="margin-top: 1em; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">CTAO Consortium</a></h4>
+    <p style="margin-bottom: 0;">The Large-Sized Telescope (LST) is a key component of the Cherenkov Telescope Array Observatory (CTAO), located in La Palma, Spain, designed to detect the lowest energy gamma rays.</p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
+  <div style="width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <a href="/images/ctao-south.jpg" style="display: block;"><img src="/images/ctao-south.jpg" alt="Artist’s impression of the CTAO-South telescope array under the Milky Way in Chile’s Atacama Desert" width="1920" height="1080" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"></a>
+    <small style="display: block; font-size: 0.8em; margin-top: 0.25em;">Illustration · <a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> (<a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>)</small>
+  </div>
+  <div style="flex: 1; min-width: 250px;">
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">CTAO Consortium</a></h4>
     <p style="margin-bottom: 0;">I am a full member of the LST Collaboration and the CTAO Consortium through my affiliation with Ruhr University Bochum.</p>
+    <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">CTAO-South array layout</a></p>
   </div>
 </div>
 
