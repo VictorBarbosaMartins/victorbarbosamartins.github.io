@@ -128,8 +128,7 @@ O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor B
   <a href="/images/ctao-south.jpg" style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;"><img src="/images/ctao-south.jpg?v=1cf1e59" alt="Concepção artística do conjunto de telescópios do CTAO Sul sob a Via Láctea no deserto do Atacama, Chile" width="1920" height="1080" loading="eager" style="width: 100%; height: auto; border-radius: 8px;"></a>
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">Consórcio CTAO</a></h4>
-    <p style="margin-bottom: 0.5em;">O Cherenkov Telescope Array Observatory (CTAO) usará dois conjuntos de telescópios, em La Palma (Espanha) e no deserto do Atacama (Chile), para observar raios gama com energias de 20 GeV a 300 TeV.</p>
-    <p style="margin-bottom: 0;">O Consórcio CTAO, antes conhecido como CTAC, é uma colaboração internacional de especialistas em astronomia de raios gama dedicada à exploração científica do observatório. O consórcio elaborou a primeira proposta de <a href="https://arxiv.org/abs/1709.07997">objetivos científicos prioritários do CTAO</a> e contribuiu para o projeto conceitual do instrumento.</p>
+    <p style="margin-bottom: 0;">O CTAO está em construção e contará com 66 telescópios (13 na Espanha e 53 no Chile) para observar raios gama de 20 GeV a 300 TeV. O consórcio propôs os principais objetivos científicos do observatório.</p>
     <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">Configuração do CTAO Sul</a></p>
   </div>
 </div>

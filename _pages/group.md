@@ -128,8 +128,7 @@ The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor 
   <a href="/images/ctao-south.jpg" style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;"><img src="/images/ctao-south.jpg?v=1cf1e59" alt="Artist’s impression of the CTAO-South telescope array under the Milky Way in Chile’s Atacama Desert" width="1920" height="1080" loading="eager" style="width: 100%; height: auto; border-radius: 8px;"></a>
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">CTAO Consortium</a></h4>
-    <p style="margin-bottom: 0.5em;">The Cherenkov Telescope Array Observatory (CTAO) will use two telescope arrays, one on La Palma in Spain and the other in Chile’s Atacama Desert, to observe gamma rays with energies from 20 GeV to 300 TeV.</p>
-    <p style="margin-bottom: 0;">The CTAO Consortium, formerly known as CTAC, is an international collaboration of gamma-ray astronomers dedicated to the scientific exploitation of the observatory. The consortium drafted the first proposal outlining the <a href="https://arxiv.org/abs/1709.07997">CTAO’s core science goals</a> and contributed to the instrument’s conceptual design.</p>
+    <p style="margin-bottom: 0;">The CTAO is under construction and will use 66 telescopes (13 in Spain and 53 in Chile) to observe gamma rays from 20 GeV to 300 TeV. The consortium proposed the observatory’s key science goals.</p>
     <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">CTAO-South array layout</a></p>
   </div>
 </div>
