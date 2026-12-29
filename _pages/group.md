@@ -13,7 +13,7 @@ author_profile: true
 The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor Barbosa Martins joined the Federal University of Goiás (UFG). Under his leadership, the group focuses on high-energy astrophysics, multi-messenger astronomy, and scientific instrumentation.
 
 <div align="center" style="margin-bottom: 2em;">
-  <img src="/images/group_photo.jpg" alt="AstroGYN Group Photo" style="width: 100%; max-width: 800px; border-radius: 8px;">
+  <img src="/images/group_photo.jpg" alt="AstroGYN Group Photo" style="width: 100%; max-width: 800px; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 46%; border-radius: 8px;">
 </div>
 
 ### Current Members
@@ -137,4 +137,4 @@ The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor 
 ---
 
 ### Join us
-We are always looking for motivated students (IC, Master's, or PhD). Please contact me via email if you are interested in joining our research projects.
+We are always looking for motivated undergraduate researchers (IC), master’s students, PhD students, and postdoctoral researchers. Please contact me via email if you are interested in joining our research projects.

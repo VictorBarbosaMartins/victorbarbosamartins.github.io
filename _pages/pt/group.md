@@ -13,7 +13,7 @@ author_profile: true
 O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor Barbosa Martins ingressou na Universidade Federal de Goiás (UFG). Sob sua liderança, o grupo atua nas áreas de astrofísica de altas energias, astronomia multimensageira e instrumentação científica.
 
 <div align="center" style="margin-bottom: 2em;">
-  <img src="/images/group_photo.jpg" alt="Foto do Grupo AstroGYN" style="width: 100%; max-width: 800px; border-radius: 8px;">
+  <img src="/images/group_photo.jpg" alt="Foto do Grupo AstroGYN" style="width: 100%; max-width: 800px; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 46%; border-radius: 8px;">
 </div>
 
 ### Membros Atuais
@@ -137,4 +137,4 @@ O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor B
 ---
 
 ### Junte-se ao Grupo
-Estamos sempre em busca de alunos motivados (IC, Mestrado ou Doutorado). Se você tem interesse em participar de nossos projetos de pesquisa, entre em contato por e-mail.
+Estamos sempre em busca de estudantes de iniciação científica (IC), mestrado e doutorado, assim como de pesquisadores de pós-doutorado. Se você tem interesse em participar de nossos projetos de pesquisa, entre em contato por e-mail.
