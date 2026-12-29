@@ -6,11 +6,15 @@ excerpt: "About me"
 author_profile: true
 ---
 
-I am an Assistant Professor at the [Physics Institute](https://if.ufg.br/) of the **Federal University of Goiás (UFG)**, Brazil, and I hold a **CNPq Productivity Scholarship**. I am also a member of the [Graduate Program in Physics (PPG)](https://posgraduacao.if.ufg.br/). I am a **Physical Engineer** and my research is focused on **Astroparticle Physics** and **Multi-messenger Astronomy**.
+I am an Assistant Professor at the [Institute of Physics](https://if.ufg.br/) of the [Federal University of Goiás (UFG)](https://ufg.br/) in Brazil. I am a member of UFG’s [Graduate Program in Physics (PPG)](https://posgraduacao.if.ufg.br/) and hold a [CNPq](https://www.gov.br/cnpq/pt-br) Research Productivity Fellowship.
 
-My work involves analyzing data from various high-energy and multi-wavelength observatories to study extreme cosmic environments. My primary research interests include **multi-messenger astronomy**, **optical polarization**, and the study of **extra-galactic environments**, with a particular focus on **radio galaxies and other types of Active Galactic Nuclei (AGN)**. I also contribute to the development of next-generation instrumentation for high-energy astrophysics using data from the **[H.E.S.S.](https://hess-experiment.eu/)** array and the **[Cherenkov Telescope Array Observatory (CTAO)](https://www.ctao.org/)**.
+Trained as a physical engineer, I work in **astroparticle physics** and **multi-messenger astronomy**. I use observations across the electromagnetic spectrum to study **radio galaxies** and other **active galactic nuclei (AGN)**. I am particularly interested in how these objects produce very-high-energy gamma rays and whether they are a source of ultra-high-energy cosmic rays.
 
-Before joining UFG, I was a postdoctoral researcher at **Ruhr University Bochum** and **DESY** in Germany.
+I am a full member of the [H.E.S.S. Collaboration](https://hess-experiment.eu/) and an external collaborator with the [Multi-Messenger Group](https://www.astro.ruhr-uni-bochum.de/?page_id=9226&lang=en) at [Ruhr University Bochum](https://www.ruhr-uni-bochum.de/en). Through my affiliation with the group, I am also a full member of the [Large-Sized Telescope (LST) Collaboration](https://lst.iac.es/) and the [CTAO Consortium](https://www.ctao.org/partners/ctao-consortium/).
+
+I help develop instruments and software for two next-generation gamma-ray observatories, the [Cherenkov Telescope Array Observatory (CTAO)](https://www.ctao.org/) and the [Southern Wide-field Gamma-ray Observatory (SWGO)](https://www.swgo.org/).
+
+Before joining UFG, I held postdoctoral positions at Ruhr University Bochum and [DESY](https://desy.de/index_eng.html) in Germany.
 
 My full academic history and publications can be found on my [Lattes CV](http://lattes.cnpq.br/0386103996676475).
 
