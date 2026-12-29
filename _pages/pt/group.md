@@ -125,13 +125,11 @@ O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor B
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <div style="width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
-    <a href="/images/ctao-south.jpg" style="display: block;"><img src="/images/ctao-south.jpg" alt="Concepção artística do conjunto de telescópios do CTAO Sul sob a Via Láctea no deserto do Atacama, Chile" width="1920" height="1080" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"></a>
-    <small style="display: block; font-size: 0.8em; margin-top: 0.25em;">Ilustração · <a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> (<a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>)</small>
-  </div>
+  <a href="/images/ctao-south.jpg" style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;"><img src="/images/ctao-south.jpg?v=1cf1e59" alt="Concepção artística do conjunto de telescópios do CTAO Sul sob a Via Láctea no deserto do Atacama, Chile" width="1920" height="1080" loading="eager" style="width: 100%; height: auto; border-radius: 8px;"></a>
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">Consórcio CTAO</a></h4>
-    <p style="margin-bottom: 0;">Por meio do meu vínculo com a Ruhr University Bochum, sou membro pleno da Colaboração LST e do Consórcio CTAO.</p>
+    <p style="margin-bottom: 0.5em;">O Cherenkov Telescope Array Observatory (CTAO) usará dois conjuntos de telescópios, em La Palma (Espanha) e no deserto do Atacama (Chile), para observar raios gama com energias de 20 GeV a 300 TeV.</p>
+    <p style="margin-bottom: 0;">O Consórcio CTAO, antes conhecido como CTAC, é uma colaboração internacional de especialistas em astronomia de raios gama dedicada à exploração científica do observatório. O consórcio elaborou a primeira proposta de <a href="https://arxiv.org/abs/1709.07997">objetivos científicos prioritários do CTAO</a> e contribuiu para o projeto conceitual do instrumento.</p>
     <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">Configuração do CTAO Sul</a></p>
   </div>
 </div>
@@ -148,3 +146,5 @@ O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor B
 
 ### Junte-se ao Grupo
 Estamos sempre em busca de estudantes de iniciação científica (IC), mestrado e doutorado, assim como de pesquisadores de pós-doutorado. Se você tem interesse em participar de nossos projetos de pesquisa, entre em contato por e-mail.
+
+<p style="margin-top: 2em; font-size: 0.8em;">Imagem do CTAO Sul por <a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">Licença</a></p>
