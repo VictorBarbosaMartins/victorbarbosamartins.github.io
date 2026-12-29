@@ -10,7 +10,7 @@ author_profile: true
   <p><strong>Grupo de Astrofísica de Partículas IF-UFG</strong></p>
 </div>
 
-O grupo **AstroGYN**, liderado pelo Prof. Victor Barbosa Martins, foca em astrofísica de altas energias, astronomia multi-mensageira e instrumentação científica.
+O grupo **AstroGYN** nasceu no segundo semestre de 2025, quando o Prof. Victor Barbosa Martins ingressou na Universidade Federal de Goiás (UFG). Sob sua liderança, o grupo atua nas áreas de astrofísica de altas energias, astronomia multimensageira e instrumentação científica.
 
 <div align="center" style="margin-bottom: 2em;">
   <img src="/images/group_photo.jpg" alt="Foto do Grupo AstroGYN" style="width: 100%; max-width: 800px; border-radius: 8px;">
@@ -38,15 +38,14 @@ O grupo **AstroGYN**, liderado pelo Prof. Victor Barbosa Martins, foca em astrof
   </div>
 </div>
 
-#### Trabalho de Conclusão de Curso (TCC)
-
 <div style="display: flex; align-items: flex-start; margin-bottom: 2em;">
   <img src="/images/bruno.jpg" alt="Bruno Chaves Gustavo" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-right: 20px; flex-shrink: 0;">
   <div>
     <h4 style="margin-top: 0; margin-bottom: 0.5em;">Bruno Chaves Gustavo</h4>
-    <p style="margin-bottom: 0;"><strong>Projeto:</strong> Geometria do Campo Magnético e Polarização em Jatos de AGNs</p>
   </div>
 </div>
+
+#### Trabalho de Conclusão de Curso (TCC)
 
 <div style="display: flex; align-items: flex-start; margin-bottom: 2em;">
   <div style="width: 120px; height: 120px; border-radius: 50%; background-color: #ddd; margin-right: 20px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: #666; font-size: 14px; text-align: center;">Sem Foto</div>
@@ -92,12 +91,27 @@ O grupo **AstroGYN**, liderado pelo Prof. Victor Barbosa Martins, foca em astrof
 
 ---
 
+### Ex-membros
+
+#### Trabalho de Conclusão de Curso (TCC)
+
+<div style="display: flex; align-items: flex-start; margin-bottom: 2em;">
+  <img src="/images/bruno.jpg" alt="Bruno Chaves Gustavo" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-right: 20px; flex-shrink: 0;">
+  <div>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;">Bruno Chaves Gustavo</h4>
+    <p style="margin-bottom: 0;"><strong>Projeto:</strong> Geometria do Campo Magnético e Polarização em Jatos de AGNs</p>
+    <p style="margin: 0.4em 0 0;"><em>Bruno continua no grupo como mestrando.</em></p>
+  </div>
+</div>
+
+---
+
 ### Colaborações
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
   <img src="/images/hess.jpg" alt="Observatório H.E.S.S. na Namíbia" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;">Colaboração H.E.S.S.</h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://hess-experiment.eu/">Colaboração H.E.S.S.</a></h4>
     <p style="margin-bottom: 0;">O High Energy Stereoscopic System (H.E.S.S.) é um sistema de telescópios Cherenkov localizado na Namíbia, dedicado à investigação de raios gama cósmicos na faixa de energia de dezenas de GeV a dezenas de TeV.</p>
   </div>
 </div>
@@ -105,17 +119,15 @@ O grupo **AstroGYN**, liderado pelo Prof. Victor Barbosa Martins, foca em astrof
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
   <img src="/images/lst.jpg" alt="Large-Sized Telescope (LST) em La Palma" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;">Colaboração LST (CTAO)</h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://lst.iac.es/">Colaboração LST (CTAO)</a></h4>
     <p style="margin-bottom: 0.5em;">O Large-Sized Telescope (LST) é um dos principais componentes do Cherenkov Telescope Array Observatory (CTAO), localizado em La Palma, Espanha. Ele é projetado para detectar os raios gama de mais baixa energia observáveis pelo CTAO.</p>
-    <p style="margin-bottom: 0; font-size: 0.9em;"><em>Nota: Minha participação na Colaboração LST se dá através da Ruhr-Universität Bochum.</em></p>
+    <h4 style="margin-top: 1em; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">Consórcio CTAO</a></h4>
+    <p style="margin-bottom: 0;">Por meio do meu vínculo com a Ruhr University Bochum, sou membro pleno da Colaboração LST e do Consórcio CTAO.</p>
   </div>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <figure style="width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
-    <img src="/images/swgo_atacama.png" alt="Vista de Pampa La Bola, local escolhido para o SWGO no Parque Astronômico do Atacama, no Chile" width="900" height="403" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;">
-    <figcaption style="font-size: 0.75em;">Foto: <a href="https://www.swgo.org/SWGOWiki/doku.php?id=site_press_release">Cesar Ocampo, AAP</a></figcaption>
-  </figure>
+  <img src="/images/swgo_atacama.png" alt="Vista de Pampa La Bola, local escolhido para o SWGO no Parque Astronômico do Atacama, no Chile" width="900" height="403" loading="lazy" style="width: 250px; max-width: 100%; height: auto; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
   <div style="flex: 1; min-width: 250px;">
     <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.swgo.org/">Colaboração SWGO</a></h4>
     <p style="margin-bottom: 0;">O Southern Wide-field Gamma-ray Observatory (SWGO) será instalado no Parque Astronômico do Atacama, no Chile. Com um conjunto de detectores Cherenkov de água, o observatório monitorará uma ampla região do céu austral em busca de raios gama de muito alta e ultra-alta energia.</p>
