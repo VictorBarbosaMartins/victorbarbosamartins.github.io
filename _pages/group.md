@@ -109,34 +109,45 @@ The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor 
 ### Collaborations
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <img src="/images/hess.jpg" alt="H.E.S.S. Observatory in Namibia" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
+  <figure style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <img src="/images/hess.jpg" alt="H.E.S.S. Observatory in Namibia" style="display: block; width: 100%; height: auto; border-radius: 8px; margin: 0;">
+    <figcaption style="margin: 4px 0 0; font-size: max(11px, 0.625rem); line-height: 1.3; text-align: center;"><a href="https://commons.wikimedia.org/wiki/File:HESS_II_gamma_ray_experiment_five_telescope_array.jpg">Klepser, DESY/H.E.S.S.</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+  </figure>
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://hess-experiment.eu/">H.E.S.S. Collaboration</a></h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em; font-size: 1.1em;"><a href="https://hess-experiment.eu/">H.E.S.S. Collaboration</a></h4>
     <p style="margin-bottom: 0;">The High Energy Stereoscopic System (H.E.S.S.) is an array of Imaging Atmospheric Cherenkov Telescopes located in Namibia, investigating cosmic gamma rays in the energy range from tens of GeV to tens of TeV.</p>
   </div>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <img src="/images/lst.jpg" alt="Large-Sized Telescope (LST) at La Palma" style="width: 250px; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
+  <figure style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <img src="/images/lst.jpg" alt="Large-Sized Telescope (LST) at La Palma" style="display: block; width: 100%; height: auto; border-radius: 8px; margin: 0;">
+    <figcaption style="margin: 4px 0 0; font-size: max(11px, 0.625rem); line-height: 1.3; text-align: center;"><a href="https://science.nasa.gov/image-article/apod-2026-september-26-mirrored-meteor-and-milky-way/">© Jeff Dai (TWAN)</a></figcaption>
+  </figure>
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://lst.iac.es/">LST Collaboration (CTAO)</a></h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em; font-size: 1.1em;"><a href="https://lst.iac.es/">LST Collaboration (CTAO)</a></h4>
     <p style="margin-bottom: 0;">The Large-Sized Telescope (LST) is a key component of the Cherenkov Telescope Array Observatory (CTAO), located in La Palma, Spain, designed to detect the lowest energy gamma rays.</p>
   </div>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <a href="/images/ctao-south.jpg" style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;"><img src="/images/ctao-south.jpg?v=1cf1e59" alt="Artist’s impression of the CTAO-South telescope array under the Milky Way in Chile’s Atacama Desert" width="1920" height="1080" loading="eager" style="width: 100%; height: auto; border-radius: 8px;"></a>
+  <figure style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <a href="/images/ctao-south.jpg"><img src="/images/ctao-south.jpg?v=1cf1e59" alt="Artist’s impression of the CTAO-South telescope array under the Milky Way in Chile’s Atacama Desert" width="1920" height="1080" loading="eager" style="display: block; width: 100%; height: auto; border-radius: 8px; margin: 0;"></a>
+    <figcaption style="margin: 4px 0 0; font-size: max(11px, 0.625rem); line-height: 1.3; text-align: center;"><a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> · <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a></figcaption>
+  </figure>
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.ctao.org/partners/ctao-consortium/">CTAO Consortium</a></h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em; font-size: 1.1em;"><a href="https://www.ctao.org/partners/ctao-consortium/">CTAO Consortium</a></h4>
     <p style="margin-bottom: 0;">The CTAO is under construction and will use 66 telescopes (13 in Spain and 53 in Chile) to observe gamma rays from 20 GeV to 300 TeV. The consortium proposed the observatory’s key science goals.</p>
-    <p style="margin: 0.5em 0 0;"><a href="https://www.ctao.org/wp-content/uploads/CTAO_South_Beta_Final_2026-scaled.png">CTAO-South array layout</a></p>
   </div>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
-  <img src="/images/swgo_atacama.png" alt="Pampa La Bola, the site selected for SWGO in Chile’s Atacama Astronomical Park" width="900" height="403" loading="lazy" style="width: 250px; max-width: 100%; height: auto; border-radius: 8px; margin-right: 20px; margin-bottom: 10px;">
+  <figure style="display: block; width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <img src="/images/swgo_atacama.png" alt="Pampa La Bola, the site selected for SWGO in Chile’s Atacama Astronomical Park" width="900" height="403" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 8px; margin: 0;">
+    <figcaption style="margin: 4px 0 0; font-size: max(11px, 0.625rem); line-height: 1.3; text-align: center;"><a href="https://www.swgo.org/SWGOWiki/doku.php?id=site_press_release">Cesar Ocampo, AAP</a></figcaption>
+  </figure>
   <div style="flex: 1; min-width: 250px;">
-    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.swgo.org/">SWGO Collaboration</a></h4>
+    <h4 style="margin-top: 0; margin-bottom: 0.5em; font-size: 1.1em;"><a href="https://www.swgo.org/">SWGO Collaboration</a></h4>
     <p style="margin-bottom: 0;">The Southern Wide-field Gamma-ray Observatory (SWGO) will be located at the Atacama Astronomical Park in Chile. Its array of water Cherenkov detectors will monitor a large portion of the southern sky for very-high-energy and ultra-high-energy gamma rays.</p>
   </div>
 </div>
@@ -145,5 +156,3 @@ The **AstroGYN** group was formed in the second half of 2025, when Prof. Victor 
 
 ### Join us
 We are always looking for motivated undergraduate researchers (IC), master’s students, PhD students, and postdoctoral researchers. Please contact me via email if you are interested in joining our research projects.
-
-<p style="margin-top: 2em; font-size: 0.8em;">CTAO-South image by <a href="https://www.ctao.org/emission-to-discovery/array-sites/ctao-south/">CTAO</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">License</a></p>
