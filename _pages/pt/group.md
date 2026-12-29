@@ -111,6 +111,17 @@ O grupo **AstroGYN**, liderado pelo Prof. Victor Barbosa Martins, foca em astrof
   </div>
 </div>
 
+<div style="display: flex; align-items: center; margin-bottom: 2em; flex-wrap: wrap;">
+  <figure style="width: 250px; max-width: 100%; margin: 0 20px 10px 0;">
+    <img src="/images/swgo_atacama.png" alt="Vista de Pampa La Bola, local escolhido para o SWGO no Parque Astronômico do Atacama, no Chile" width="900" height="403" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;">
+    <figcaption style="font-size: 0.75em;">Foto: <a href="https://www.swgo.org/SWGOWiki/doku.php?id=site_press_release">Cesar Ocampo, AAP</a></figcaption>
+  </figure>
+  <div style="flex: 1; min-width: 250px;">
+    <h4 style="margin-top: 0; margin-bottom: 0.5em;"><a href="https://www.swgo.org/">Colaboração SWGO</a></h4>
+    <p style="margin-bottom: 0;">O Southern Wide-field Gamma-ray Observatory (SWGO) será instalado no Parque Astronômico do Atacama, no Chile. Com um conjunto de detectores Cherenkov de água, o observatório monitorará uma ampla região do céu austral em busca de raios gama de muito alta e ultra-alta energia.</p>
+  </div>
+</div>
+
 ---
 
 ### Junte-se ao Grupo
