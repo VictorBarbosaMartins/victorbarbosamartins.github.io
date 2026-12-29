@@ -6,12 +6,16 @@ excerpt: "Sobre mim"
 author_profile: true
 ---
 
-Sou Professor Assistente no [Instituto de Física](https://if.ufg.br/) da **Universidade Federal de Goiás (UFG)**, **bolsista de Produtividade do CNPq**, e membro do [Programa de Pós-Graduação em Física (PPG)](https://posgraduacao.if.ufg.br/). Sou **Engenheiro Físico** e minha pesquisa é focada em **Astrofísica de Partículas** e **Astronomia Multi-mensageira**.
+Sou professor assistente no [Instituto de Física](https://if.ufg.br/) da **Universidade Federal de Goiás (UFG)** e **bolsista de Produtividade em Pesquisa do [CNPq](https://www.gov.br/cnpq/pt-br)**. Também integro o [Programa de Pós-Graduação em Física (PPG)](https://posgraduacao.if.ufg.br/) da UFG.
 
-Meu trabalho envolve a análise de dados de diversos observatórios de altas energias e multi-comprimento de onda para estudar ambientes cósmicos extremos. Meus principais interesses de pesquisa incluem **astronomia multi-mensageira**, **polarização óptica** e o estudo de **ambientes extra-galácticos**, com foco particular em **radiogaláxias e outros tipos de Núcleos Ativos de Galáxias (AGN)**. Também contribuo para o desenvolvimento de instrumentação de próxima geração para astrofísica de altas energias utilizando dados do **[H.E.S.S.](https://hess-experiment.eu/)** e do **[Cherenkov Telescope Array Observatory (CTAO)](https://www.ctao.org/)**.
+Minha pesquisa concentra-se em **Astrofísica de Partículas** e **Astronomia Multimensageira**, com ênfase em **raios gama de muito alta energia** e **raios cósmicos de ultra-alta energia**. Estudo diversos ambientes astrofísicos e tenho especial interesse em fontes extragalácticas, sobretudo em **radiogaláxias e outros tipos de núcleos ativos de galáxias (AGN)**.
 
-Antes de ingressar na UFG, fui pesquisador de pós-doutorado na **Ruhr University Bochum** e no **DESY**, na Alemanha.
+Sou membro pleno da [Colaboração H.E.S.S.](https://hess-experiment.eu/) e colaborador externo do [Grupo de Astronomia Multimensageira](https://www.astro.ruhr-uni-bochum.de/?page_id=9226&lang=en) da [Ruhr University Bochum](https://www.ruhr-uni-bochum.de/en). Por meio desse vínculo, também sou membro pleno da [Colaboração Large-Sized Telescope (LST)](https://lst.iac.es/) e do [Consórcio CTAO](https://www.ctao.org/partners/ctao-consortium/).
 
-Meu histórico acadêmico completo e publicações podem ser encontrados no meu [Currículo Lattes](http://lattes.cnpq.br/0386103996676475).
+Também me interesso por **instrumentação e desenvolvimento de software** para a próxima geração de observatórios de astrofísica de altas energias, como o [Cherenkov Telescope Array Observatory (CTAO)](https://www.ctao.org/) e o [Southern Wide-field Gamma-ray Observatory (SWGO)](https://www.swgo.org/).
+
+Antes de ingressar na UFG, fiz pós-doutorado na **Ruhr University Bochum** e no [**DESY**](https://desy.de/index_eng.html), na Alemanha.
+
+Meu histórico acadêmico completo e minhas publicações estão disponíveis no [Currículo Lattes](http://lattes.cnpq.br/0386103996676475).
 
 <div style="clear: both; padding-top: 2em; border-top: 1px solid #eee; margin-top: 3em;"></div>
