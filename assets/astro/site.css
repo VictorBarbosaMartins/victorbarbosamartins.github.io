@@ -712,6 +712,9 @@ footer small {
   background: var(--tone);
   border-radius: var(--round);
 }
+.member img.portrait-top {
+  object-position: 50% 0;
+}
 .member img,
 .initials {
   border-radius: 50%;
