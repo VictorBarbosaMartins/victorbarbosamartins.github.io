@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}" data-dark="1">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% unless page.title == site.title %}{{ page.title | escape }} · {% endunless %}{{ site.title }} · AstroGYN</title>
+    <meta name="description" content="{% if page.lang == 'pt' %}{{ site.author.bio_pt | escape }}{% else %}{{ site.author.bio | escape }}{% endif %}">
+    <link rel="canonical" href="{{ site.url }}{{ page.permalink }}">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{% if page.lang == 'en' %}{{ page.permalink }}{% else %}{{ page.alternate }}{% endif %}">
+    <link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{% if page.lang == 'pt' %}{{ page.permalink }}{% else %}{{ page.alternate }}{% endif %}">
+    <script>
+      try {
+        if (localStorage.getItem('astro-theme') === '0') document.documentElement.dataset.dark = '0'
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/assets/astro/site.css">
+    <script defer src="/assets/astro/site.js"></script>
+  </head>
+  <body>
+    {% if page.lang == 'pt' %}
+      {% include astro/header-pt.html %}
+    {% else %}
+      {% include astro/header-en.html %}
+    {% endif %}
+    <main>{{ content }}</main>
+    {% if page.lang == 'pt' %}
+      {% include astro/footer-pt.html %}
+      {% include astro/dialog-pt.html %}
+    {% else %}
+      {% include astro/footer-en.html %}
+      {% include astro/dialog-en.html %}
+    {% endif %}
+  </body>
+</html>

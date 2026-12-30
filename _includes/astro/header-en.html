@@ -1,0 +1,36 @@
+<header>
+  <div class="wrap mast">
+    <a href="/" class="brand"
+      ><span class="astro-symbol mark" aria-hidden="true"
+        ><img src="/images/astro/astrogyn_logo.webp" alt="" class="" /></span
+      ><span class="brandname">Victor <span>Barbosa Martins</span></span></a
+    >
+    <nav id="nav">
+    <a href="/" {% if page.permalink == "/" %}aria-current="page"{% endif %}>Home</a>
+    <a href="/publications/" {% if page.permalink == "/publications/" %}aria-current="page"{% endif %}>Publications</a>
+    <a href="/cv/" {% if page.permalink == "/cv/" %}aria-current="page"{% endif %}>CV</a>
+    <a href="/teaching/" {% if page.permalink == "/teaching/" %}aria-current="page"{% endif %}>Teaching</a>
+    <a href="/group/" {% if page.permalink == "/group/" %}aria-current="page"{% endif %}>AstroGYN</a>
+    <a href="/news/" {% if page.permalink == "/news/" %}aria-current="page"{% endif %}>News</a>
+    <a href="/visitors/" {% if page.permalink == "/visitors/" %}aria-current="page"{% endif %}>Visitors</a>
+  </nav>
+    <div class="actions">
+      <a class="lang" href="{{ page.alternate }}" aria-label="Mudar para português"><em>PT</em> <span>/</span> EN</a
+      ><button type="button" data-do="mode" class="mode" title="Light mode" aria-label="Light mode"><svg class="sun" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 0 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg class="moon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button><button class="burger" data-do="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <svg
+          aria-hidden="true"
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.65"
+        >
+          <path d="M2 7h20M2 17h20" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>

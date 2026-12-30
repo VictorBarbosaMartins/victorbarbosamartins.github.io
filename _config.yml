@@ -8,10 +8,9 @@ repository: VictorBarbosaMartins/victorbarbosamartins.github.io
 author:
   name: "Victor Barbosa Martins"
   avatar: "profile.jpg"
-  bio: "I am an Assistant Professor at UFG and lead AstroGYN. I study very-high-energy gamma rays and ultra-high-energy cosmic rays."
-  bio_pt: "Sou professor assistente na UFG e lidero o AstroGYN. Estudo raios gama de muito alta energia e raios cósmicos de ultra-alta energia."
+  bio: "I am an Assistant Professor at UFG and lead the research group AstroGYN, which focuses on astroparticle physics and multi-messenger astronomy. I study very-high-energy gamma rays and ultra-high-energy cosmic rays."
+  bio_pt: "Sou professor assistente na UFG e lidero o grupo de pesquisa AstroGYN, dedicado à astrofísica de partículas e à astronomia multimensageira. Estudo raios gama de muito alta energia e raios cósmicos de ultra-alta energia."
   location: "Goiânia, Brazil"
-  email: "barbosamartins@ufg.br"
   uri: "https://victorbarbosamartins.github.io"
   github: "VictorBarbosaMartins"
   linkedin: "victor-barbosa-martins"

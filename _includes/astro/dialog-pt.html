@@ -1,0 +1,52 @@
+<dialog id="modal">
+  <button type="button" data-do="close" class="round close" title="Fechar" aria-label="Fechar">
+    <svg
+      aria-hidden="true"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="1.65"
+    >
+      <path d="M5 5l14 14M19 5 5 19" />
+    </svg>
+  </button>
+  <div id="dialog-content"></div>
+</dialog>
+<template id="contact"
+  ><div class="kicker">Victor Barbosa Martins</div>
+  <h2 id="contactHeading">Contato</h2>
+  <form id="verify">
+    <p>Para ver meu e-mail, resolva esta soma.</p>
+    <div class="sum">
+      <label for="solution"></label
+      ><input
+        id="solution"
+        inputmode="numeric"
+        autocomplete="off"
+        maxlength="2"
+        required
+        aria-describedby="feedback"
+      />
+    </div>
+    <p role="alert" id="feedback"></p>
+    <button class="btn" type="submit">
+      <svg
+        aria-hidden="true"
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="1.65"
+      >
+        <path d="M3 5h18v14H3z M3 6l9 7 9-7" /></svg
+      >Mostrar e-mail
+    </button>
+  </form></template
+>
