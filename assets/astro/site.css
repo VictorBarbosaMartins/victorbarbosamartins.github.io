@@ -377,12 +377,6 @@ nav a[aria-current]:after {
   line-height: 1.01;
   font-size: clamp(62px, 6.45vw, 94px);
 }
-.skycopy p {
-  font-size: 19px;
-  color: #ecf3ff;
-  width: min(500px, 88%);
-  line-height: 1.56;
-}
 .scenefoot,
 .controls {
   display: flex;
@@ -971,10 +965,6 @@ dialog h3 {
   .skycopy h1 {
     font-size: 7.5vw;
   }
-  .skycopy p {
-    font-size: 18px;
-    max-width: 450px;
-  }
 }
 @media (max-width: 730px) {
   body {
@@ -1046,10 +1036,6 @@ dialog h3 {
   .skycopy h1 {
     font-size: clamp(39px, 10.6vw, 65px);
     margin: 18px 0;
-  }
-  .skycopy p {
-    font-size: 16px;
-    width: 100%;
   }
   .scenefoot {
     padding-bottom: 20px;
@@ -1567,10 +1553,7 @@ nav a[aria-current]:after,
 .science-icon {
   overflow: visible;
 }
-.skycopy p {
-  width: min(590px, 85%);
-  text-wrap: pretty;
-}
+
 @media (min-width: 941px) and (max-width: 1150px) {
   .wrap.mast {
     width: 94%;
@@ -1588,9 +1571,6 @@ nav a[aria-current]:after,
   }
 }
 @media (max-width: 730px) {
-  .skycopy p {
-    width: 100%;
-  }
   .research button svg.science-icon {
     height: 42px;
     width: 42px;
@@ -1725,6 +1705,26 @@ nav a[aria-current]:after,
 }
 .story-photos figure:only-child {
   grid-column: 1/-1;
+}
+.short-story .story-photos {
+  grid-row: 1;
+}
+.short-story .story-photos .photo img {
+  aspect-ratio: 8/5;
+  object-fit: cover;
+  object-position: 50% 46%;
+}
+.short-story .story-photos .photo img.pickup {
+  aspect-ratio: 4/3;
+  object-position: 50% 78%;
+}
+.short-story .story-lead .out {
+  margin-top: 1.15em;
+}
+@media (max-width: 940px) {
+  .short-story .story-photos {
+    margin-bottom: 0;
+  }
 }
 .story-photos .photo img {
   width: 100%;
