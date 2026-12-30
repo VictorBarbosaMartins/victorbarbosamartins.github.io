@@ -1912,6 +1912,92 @@ nav a[aria-current]:after,
   }
 }
 
+/* Group reading list */
+.grouphead .btns {
+  flex-wrap: wrap;
+}
+#materials {
+  padding-top: clamp(42px, 6vw, 76px);
+}
+.materials-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+  gap: 5%;
+  align-items: start;
+  margin-top: 30px;
+}
+.readings {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.readings li {
+  border-top: 1px solid var(--rule);
+  padding: 22px 0;
+}
+.readings li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.readings h3,
+.group-resources h3 {
+  font-size: clamp(19px, 1.65vw, 22px);
+  line-height: 1.28;
+}
+.readings h3 {
+  margin: 6px 0;
+}
+.reading-title {
+  color: var(--ink);
+  text-decoration: none;
+}
+.reading-title:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.reading-title svg {
+  color: var(--flare);
+  vertical-align: baseline;
+}
+.readings p {
+  font-size: 15px;
+  color: var(--muted);
+}
+.group-resources {
+  background: var(--tone);
+  padding: clamp(22px, 2.5vw, 32px);
+  border-radius: var(--round);
+}
+.group-resources p {
+  margin-top: 9px;
+  font-size: 16px;
+}
+.group-resources h3 + p + h3 {
+  border-top: 1px solid var(--rule);
+  padding-top: 22px;
+  margin-top: 22px;
+}
+.group-resources .textbutton {
+  color: var(--accent);
+  margin-top: 16px;
+}
+@media (max-width: 800px) {
+  .materials-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 20px;
+  }
+  .readings li {
+    padding: 18px 0;
+  }
+  .readings .kicker {
+    font-size: 11px;
+    letter-spacing: 0.045em;
+  }
+  .readings h3 {
+    overflow-wrap: anywhere;
+  }
+}
+
 a.lang {
   text-decoration: none;
   color: var(--ink);
