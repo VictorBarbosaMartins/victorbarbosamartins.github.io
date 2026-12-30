@@ -321,7 +321,7 @@ nav a[aria-current]:after {
 }
 .portrait {
   object-fit: cover;
-  object-position: 50% 69%;
+  object-position: 50% 28%;
 }
 .observ figcaption,
 .lightbox figcaption {
@@ -423,18 +423,20 @@ nav a[aria-current]:after {
 }
 .research > div {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 0.85fr 1fr 1fr 1.08fr;
 }
 .research button {
   font-weight: 500;
   justify-content: flex-start;
-  font-size: 18px;
-  padding: 32px 8% 32px 0;
-  gap: 16px;
+  font-size: clamp(16px, 1.38vw, 18px);
+  line-height: 1.3;
+  text-align: left;
+  padding: 32px 6% 32px 0;
+  gap: clamp(10px, 1vw, 14px);
   letter-spacing: -0.025em;
 }
 .research button + button {
-  padding-left: 9%;
+  padding-left: 6%;
   border-left: 1px solid var(--rule);
 }
 .research button:last-child {
@@ -442,6 +444,7 @@ nav a[aria-current]:after {
 }
 .research button svg:first-child {
   color: var(--accent);
+  width: clamp(44px, 4vw, 54px);
 }
 .research button svg:last-child {
   margin-left: auto;
@@ -1362,8 +1365,40 @@ nav a[aria-current]:after,
 .research button:nth-child(2) svg:first-child {
   color: var(--flare);
 }
-.research button:last-child svg:first-child {
+.research button:nth-child(3) svg:first-child {
   color: var(--violet);
+}
+.research button:last-child svg:first-child {
+  color: #087872;
+}
+[data-dark='1'] .research button:last-child svg:first-child {
+  color: #72dfd6;
+}
+@media (min-width: 731px) and (max-width: 1119px) {
+  .research > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .research button {
+    padding-block: 18px;
+  }
+  .research button:nth-child(odd) {
+    padding-left: 0;
+    border-left: none;
+  }
+  .research button:nth-child(even) {
+    padding-right: 0;
+  }
+  .research button:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}
+@media (max-width: 380px) {
+  .research button span {
+    overflow-wrap: anywhere;
+  }
+  dialog h2 {
+    overflow-wrap: anywhere;
+  }
 }
 .tabs .active,
 .grouphead .btn {
@@ -1565,9 +1600,6 @@ nav a[aria-current]:after,
   }
 }
 @media (max-width: 470px) {
-  .mast .brandname span {
-    display: block;
-  }
   .mast .brand {
     font-size: 16px;
     gap: 9px;
